@@ -2,12 +2,19 @@ Welcome to the VocampDC2018 wiki
 The 2018 VoCamp rougly followed the following schedule:
 
 Day 1 Monday Oct. 22nd
+
 8 -9 Arrival and Coffee
+
 9:00 - 9:30 Introductions, Welcome, Logistics & Schedule Overview –Note - Morning session includes a WebEx connect virtual meeting (Natcher Building Bldg 45/Conference Rm A/B  )
+
 9:30 - 10:00 Workshop Vision, Schedule, Strategy, Methods, tools... - Gary Berg-Cross and others
+
 10:00 -11:00 Working Topics (Presented by Topic Leaders)
+
  11:00- 11:15  Break
+
 11:15 – 12:15 Group organization and introductions - setting goals, scope and process (In Breakout Rooms)
+
 12:15 – 1:30  Lunch
 1:30 – 4:00 Resume topic breakout meetings Concepts, Vocabulary and Models
 4:00-5:30 Group Reports to the Whole – Natcher Building -Bldg45/Conference Rm A/B  ) Post 5:30 PM – Groups may make arrangements for dinner on their own
@@ -43,6 +50,8 @@ Participants included:
 * Pier Buttigieg (remotely)
 * Nancy Wiegand (remotely) and
 * Dalia E Varanka also remotely
+
+More information is at http://vocamp.org/wiki/DCVoCamp2018
 
 Our Topics were:
 
